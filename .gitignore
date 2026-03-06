@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+target/
+
+# Environment variables
+.env*
+!.env.example
+
+# Build outputs
+/dist
+/coverage
+
+# Tauri
+/src-tauri/target/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.DS_Store
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Tauri generated files
+.vercel/
+/build/

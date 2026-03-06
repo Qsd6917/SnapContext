@@ -1,0 +1,27 @@
+[package]
+name = "snapcontext"
+version = "0.1.0"
+description = "AI 上下文清理工具"
+authors = ["开发者"]
+edition = "2021"
+
+[[bin]]
+name = "snapcontext"
+
+[build-dependencies]
+tauri-build = { version = "2.0.0-rc", features = [] }
+
+[dependencies]
+tauri = { version = "2.0.0-rc" }
+tauri-plugin-shell = "2.0.0-rc"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+arboard = "3.4"
+log = "0.4"
+env_logger = "0.11"
+
+[features]
+# 默认情况下 Tauri 在生产模式下运行
+# 当运行 `tauri dev` 时会使用 dev 功能
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
